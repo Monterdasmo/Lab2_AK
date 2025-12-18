@@ -1,0 +1,4 @@
+/home/vboxuser/Naumenko_Maria_lab2/calculator/build/CMakeFiles/calculator.dir
+/home/vboxuser/Naumenko_Maria_lab2/calculator/build/CMakeFiles/my_app.dir
+/home/vboxuser/Naumenko_Maria_lab2/calculator/build/CMakeFiles/edit_cache.dir
+/home/vboxuser/Naumenko_Maria_lab2/calculator/build/CMakeFiles/rebuild_cache.dir
